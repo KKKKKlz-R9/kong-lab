@@ -1,0 +1,60 @@
+<svg width="245" height="245" viewBox="0 0 245 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5851_30399)">
+<path d="M0 56C0 25.0721 25.0721 0 56 0H189C219.928 0 245 25.0721 245 56V189C245 219.928 219.928 245 189 245H56C25.0721 245 0 219.928 0 189V56Z" fill="#F3F8EB" fill-opacity="0.4"/>
+<path d="M122.922 117.394L288.122 202.094L122.922 286.794L-42.2778 202.094L122.922 117.394Z" fill="#057AFF"/>
+<path d="M288.126 269.299V202.099L122.926 286.799V353.999L288.126 269.299Z" fill="url(#paint0_linear_5851_30399)"/>
+<path d="M-42.2778 269.299L122.922 353.999V286.799L-42.2778 202.099V269.299Z" fill="url(#paint1_linear_5851_30399)"/>
+<path d="M122.921 78.2107L232.121 134.211L122.921 190.211L13.7206 134.211L122.921 78.2107Z" fill="#5ABBFF"/>
+<path d="M232.126 201.411V134.211L122.926 190.211V257.411L232.126 201.411Z" fill="url(#paint2_linear_5851_30399)"/>
+<path d="M13.7206 201.411L122.921 257.411V190.211L13.7206 134.211V201.411Z" fill="url(#paint3_linear_5851_30399)"/>
+<path d="M122.924 39L178.924 67.7L122.924 96.4L66.9244 67.7L122.924 39Z" fill="#A2EB00"/>
+<path d="M178.926 134.904V67.7041L122.926 96.4041V163.604L178.926 134.904Z" fill="url(#paint4_linear_5851_30399)"/>
+<path d="M66.9244 134.904L122.924 163.604V96.4041L66.9244 67.7041V134.904Z" fill="url(#paint5_linear_5851_30399)"/>
+</g>
+<path d="M56 1.75H189C218.961 1.75 243.25 26.0386 243.25 56V189C243.25 218.961 218.961 243.25 189 243.25H56C26.0386 243.25 1.75 218.961 1.75 189V56C1.75 26.0386 26.0386 1.75 56 1.75Z" stroke="url(#paint6_linear_5851_30399)" stroke-opacity="0.5" stroke-width="3.5"/>
+<defs>
+<linearGradient id="paint0_linear_5851_30399" x1="150.926" y1="271.399" x2="177.526" y2="325.649" gradientUnits="userSpaceOnUse">
+<stop stop-color="#057AFF"/>
+<stop offset="0.745192" stop-color="#095EC9"/>
+<stop offset="0.875" stop-color="#095EC9" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#00285A" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_5851_30399" x1="96.0562" y1="271.912" x2="69.6382" y2="327.235" gradientUnits="userSpaceOnUse">
+<stop stop-color="#057AFF"/>
+<stop offset="0.745192" stop-color="#095EC9"/>
+<stop offset="0.875" stop-color="#095EC9" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#095EC9" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_5851_30399" x1="150.926" y1="174.811" x2="175.776" y2="231.511" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5ABBFF"/>
+<stop offset="0.745192" stop-color="#057AFF"/>
+<stop offset="0.875" stop-color="#057AFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#057AFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_5851_30399" x1="94.9206" y1="174.811" x2="70.7706" y2="231.161" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5ABBFF"/>
+<stop offset="0.745192" stop-color="#057AFF"/>
+<stop offset="0.875" stop-color="#057AFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#057AFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint4_linear_5851_30399" x1="150.926" y1="81.0041" x2="175.776" y2="137.704" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A2EB00"/>
+<stop offset="0.745192" stop-color="#AEFCFF"/>
+<stop offset="0.875" stop-color="#AEFCFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#AEFCFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint5_linear_5851_30399" x1="94.9244" y1="81.0041" x2="70.7744" y2="137.354" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A2EB00"/>
+<stop offset="0.745192" stop-color="#AEFCFF"/>
+<stop offset="0.875" stop-color="#AEFCFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#AEFCFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint6_linear_5851_30399" x1="156.273" y1="1.79819e-06" x2="210.936" y2="209.114" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#CCCCCC"/>
+</linearGradient>
+<clipPath id="clip0_5851_30399">
+<path d="M0 56C0 25.0721 25.0721 0 56 0H189C219.928 0 245 25.0721 245 56V189C245 219.928 219.928 245 189 245H56C25.0721 245 0 219.928 0 189V56Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>
